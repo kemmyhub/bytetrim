@@ -1,0 +1,6 @@
+{
+  "name": "FramePress — Web Image Optimizer",
+  "description": "100% client-side browser image resizer, compressor, and format converter with live before-and-after comparison and batch ZIP downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
